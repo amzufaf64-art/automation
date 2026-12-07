@@ -1,7 +1,7 @@
 
 import { test, expect } from '../../../fixtures/Page_setup';
 import { runTask, highlightClicks } from '../../../utils/taskRunner';
-// added comment
+
 
 test('Transfer', async ({ page }) => {
     await highlightClicks(page);
